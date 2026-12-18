@@ -154,21 +154,21 @@ export const projectsList = [
   {
     id: '005',
     featured: false,
-    status: { pt: 'Open Source', en: 'Open Source' },
+    status: { pt: 'Live · Open Source', en: 'Live · Open Source' },
     title: {
       pt: 'iPod Photo Extractor (.ithmb)',
       en: 'iPod Photo Extractor (.ithmb)',
     },
     subtitle: {
-      pt: 'Python 3 · Pillow · Binary Parsing (struct)',
-      en: 'Python 3 · Pillow · Binary Parsing (struct)',
+      pt: 'React · Vite · Tailwind CSS · Canvas · Python',
+      en: 'React · Vite · Tailwind CSS · Canvas · Python',
     },
     desc: {
-      pt: 'Utilitário em Python para varredura recursiva e decodificação binária (struct) de arquivos .ithmb do iPod Nano 6ª geração, exportando PNGs com recorte automático de bordas, upscale 2x, nitidez via Pillow e documentação bilíngue.',
-      en: 'Python utility for recursive scanning and binary decoding (struct) of iPod Nano 6th-gen .ithmb files into PNG images, with automatic border cropping, 2x upscaling, sharpening via Pillow, and bilingual docs.',
+      pt: 'App Web 100% client-side (GitHub Pages) + script Python para decodificação binária RGB565 de arquivos .ithmb do iPod Nano 6ª geração, com recorte seguro de bordas pretas, upscale 2x, Unsharp Mask e exportação em PNG/ZIP.',
+      en: '100% client-side Web App (GitHub Pages) + Python CLI for RGB565 binary decoding of iPod Nano 6th-gen .ithmb files, featuring safe black-border cropping, 2x upscaling, Unsharp Mask sharpening, and PNG/ZIP export.',
     },
-    tech: ['Python 3', 'Pillow (PIL)', 'Binary Parsing', 'struct', 'Batch'],
-    liveUrl: null,
+    tech: ['React', 'Vite', 'Tailwind CSS', 'HTML5 Canvas', 'JSZip', 'Python 3', 'Pillow'],
+    liveUrl: 'https://mirosmaroliveira.github.io/ipod-photo-extractor/',
     repoUrl: 'https://github.com/MirosmarOliveira/ipod-photo-extractor',
     isPrivate: false,
     color: 'from-amber-500/20 to-orange-700/5',
