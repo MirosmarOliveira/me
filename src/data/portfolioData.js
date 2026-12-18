@@ -1,0 +1,220 @@
+const CDN = 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons';
+
+export const skillGroups = [
+  {
+    id: 'backend',
+    category: { pt: 'Back-end', en: 'Back-end' },
+    color: 'from-violet-500 to-purple-700',
+    skills: [
+      { name: 'Java 21', iconUrl: `${CDN}/java/java-original.svg` },
+      { name: 'Spring Boot 3', iconUrl: `${CDN}/spring/spring-original.svg` },
+      { name: 'Spring Security / JWT', iconUrl: `${CDN}/spring/spring-original-wordmark.svg` },
+      { name: 'Hibernate / JPA', iconUrl: `${CDN}/hibernate/hibernate-original.svg` },
+      { name: 'Maven', iconUrl: `${CDN}/maven/maven-original.svg` },
+      { name: 'Node.js', iconUrl: `${CDN}/nodejs/nodejs-original.svg` },
+      { name: 'Python', iconUrl: `${CDN}/python/python-original.svg` },
+      { name: 'C#', iconUrl: `${CDN}/csharp/csharp-original.svg` },
+      { name: 'PHP', iconUrl: `${CDN}/php/php-original.svg` },
+    ],
+  },
+  {
+    id: 'frontend',
+    category: { pt: 'Front-end', en: 'Front-end' },
+    color: 'from-cyan-500 to-blue-600',
+    skills: [
+      { name: 'React', iconUrl: `${CDN}/react/react-original.svg` },
+      { name: 'TypeScript', iconUrl: `${CDN}/typescript/typescript-original.svg` },
+      { name: 'JavaScript', iconUrl: `${CDN}/javascript/javascript-original.svg` },
+      { name: 'Vite', iconUrl: `${CDN}/vitejs/vitejs-original.svg` },
+      { name: 'Tailwind CSS', iconUrl: `${CDN}/tailwindcss/tailwindcss-original.svg` },
+      { name: 'Next.js', iconUrl: `${CDN}/nextjs/nextjs-original.svg` },
+      { name: 'Vue.js', iconUrl: `${CDN}/vuejs/vuejs-original.svg` },
+      { name: 'HTML5', iconUrl: `${CDN}/html5/html5-original.svg` },
+      { name: 'CSS3', iconUrl: `${CDN}/css3/css3-original.svg` },
+    ],
+  },
+  {
+    id: 'data-cloud',
+    category: { pt: 'Banco de Dados & Cloud', en: 'Databases & Cloud' },
+    color: 'from-emerald-500 to-teal-600',
+    skills: [
+      { name: 'MySQL', iconUrl: `${CDN}/mysql/mysql-original.svg` },
+      { name: 'MariaDB', iconUrl: `${CDN}/mariadb/mariadb-original.svg` },
+      { name: 'Oracle Cloud (OCI)', iconUrl: `${CDN}/oracle/oracle-original.svg` },
+      { name: 'Linux / VPS', iconUrl: `${CDN}/linux/linux-original.svg` },
+      { name: 'Netlify', iconUrl: `${CDN}/netlify/netlify-original.svg` },
+      { name: 'Cloudinary', iconUrl: null, fallbackText: 'CLD' },
+    ],
+  },
+  {
+    id: 'tools',
+    category: { pt: 'Ferramentas & Práticas', en: 'Tools & Engineering' },
+    color: 'from-amber-500 to-orange-600',
+    skills: [
+      { name: 'Git', iconUrl: `${CDN}/git/git-original.svg` },
+      { name: 'GitHub', iconUrl: `${CDN}/github/github-original.svg` },
+      { name: 'Bitbucket', iconUrl: `${CDN}/bitbucket/bitbucket-original.svg` },
+      { name: 'Webpack', iconUrl: `${CDN}/webpack/webpack-original.svg` },
+      { name: 'ESLint', iconUrl: `${CDN}/eslint/eslint-original.svg` },
+      { name: 'IntelliJ IDEA', iconUrl: `${CDN}/intellij/intellij-original.svg` },
+      { name: 'VS Code', iconUrl: `${CDN}/vscode/vscode-original.svg` },
+    ],
+  },
+];
+
+export const projectsList = [
+  {
+    id: '001',
+    featured: true,
+    status: { pt: 'Reta Final · Produção', en: 'Final Stage · Production' },
+    title: {
+      pt: 'Vertente Shop — E-commerce & Painel Admin',
+      en: 'Vertente Shop — E-commerce & Admin Panel',
+    },
+    subtitle: {
+      pt: 'Java 21 · Spring Boot 3 · React · TypeScript',
+      en: 'Java 21 · Spring Boot 3 · React · TypeScript',
+    },
+    desc: {
+      pt: 'Plataforma completa de e-commerce em atacado e painel administrativo. Back-end em Java 21, Spring Boot 3, Spring Security, JWT, JPA/Hibernate, MariaDB, Cloudinary e testes com Mockito/H2; front-end em React, TypeScript, Vite, Tailwind CSS, TanStack Query, Zod, Recharts e jsPDF/JsBarcode.',
+      en: 'Full-stack wholesale e-commerce platform and admin dashboard. Back-end built with Java 21, Spring Boot 3, Spring Security, JWT, JPA/Hibernate, MariaDB, Cloudinary, and Mockito/H2 tests; front-end with React, TypeScript, Vite, Tailwind CSS, TanStack Query, Zod, Recharts, and jsPDF/JsBarcode.',
+    },
+    tech: ['Java 21', 'Spring Boot 3', 'Spring Security', 'JWT', 'MariaDB', 'React', 'TypeScript', 'Cloudinary'],
+    liveUrl: 'https://shop.vertenteimpulso.com.br/',
+    repoUrl: null,
+    isPrivate: true,
+    color: 'from-violet-500/20 to-purple-700/5',
+  },
+  {
+    id: '002',
+    featured: true,
+    status: { pt: 'Em Produção', en: 'Live in Production' },
+    title: {
+      pt: 'Vertente Impulso — Serviços & Soluções Web',
+      en: 'Vertente Impulso — Web Services & Solutions',
+    },
+    subtitle: {
+      pt: 'React · TypeScript · Vite · Oracle Cloud (OCI)',
+      en: 'React · TypeScript · Vite · Oracle Cloud (OCI)',
+    },
+    desc: {
+      pt: 'Plataforma institucional e comercial para prestação de serviços de desenvolvimento web, sistemas sob demanda e hospedagem em nuvem. Infraestrutura de APIs e servidores dedicados provisionada em VPS na Oracle Cloud (OCI).',
+      en: 'Commercial and institutional platform for bespoke web development, software solutions, and cloud hosting. Production APIs and dedicated servers provisioned and managed on Oracle Cloud (OCI) VPS.',
+    },
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Oracle Cloud (OCI)', 'Linux VPS'],
+    liveUrl: 'https://vertenteimpulso.com.br/',
+    repoUrl: null,
+    isPrivate: true,
+    color: 'from-cyan-500/20 to-blue-700/5',
+  },
+  {
+    id: '003',
+    featured: true,
+    status: { pt: 'Open Source', en: 'Open Source' },
+    title: {
+      pt: 'LineageApi — API RESTful de Contas',
+      en: 'LineageApi — Account Management REST API',
+    },
+    subtitle: {
+      pt: 'Java · Spring Boot · JPA/Hibernate · MySQL',
+      en: 'Java · Spring Boot · JPA/Hibernate · MySQL',
+    },
+    desc: {
+      pt: 'API RESTful em Java e Spring Boot estruturada em arquitetura em camadas (Controller, Service, Repository, DTO e Model), com persistência relacional em MySQL via Spring Data JPA/Hibernate e validação com Bean Validation.',
+      en: 'RESTful API built with Java and Spring Boot using layered architecture (Controller, Service, Repository, DTO, Model), MySQL persistence via Spring Data JPA/Hibernate, and Bean Validation.',
+    },
+    tech: ['Java', 'Spring Boot', 'Spring Data JPA', 'Hibernate', 'MySQL', 'Maven'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/MirosmarOliveira/LineageApi',
+    isPrivate: false,
+    color: 'from-emerald-500/20 to-green-700/5',
+  },
+  {
+    id: '004',
+    featured: false,
+    status: { pt: 'Live · Open Source', en: 'Live · Open Source' },
+    title: {
+      pt: 'Gerador de Links para WhatsApp',
+      en: 'WhatsApp Sales Link Generator',
+    },
+    subtitle: {
+      pt: 'JavaScript · Tailwind CSS · LocalStorage · Netlify',
+      en: 'JavaScript · Tailwind CSS · LocalStorage · Netlify',
+    },
+    desc: {
+      pt: 'Aplicação web responsiva voltada para vendas que gera links wa.me e mensagens formatadas de produtos para múltiplos atendentes, com persistência em LocalStorage, seletor de emojis, modo claro/escuro e deploy no Netlify.',
+      en: 'Responsive sales web app that builds wa.me links and formatted product messages for multiple agents, featuring LocalStorage persistence, emoji picker, light/dark mode, and Netlify deployment.',
+    },
+    tech: ['JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'LocalStorage', 'Netlify'],
+    liveUrl: 'https://mirosmaroliveirawalink.netlify.app/',
+    repoUrl: 'https://github.com/MirosmarOliveira/gerador',
+    isPrivate: false,
+    color: 'from-green-500/20 to-teal-700/5',
+  },
+  {
+    id: '005',
+    featured: false,
+    status: { pt: 'Open Source', en: 'Open Source' },
+    title: {
+      pt: 'iPod Photo Extractor (.ithmb)',
+      en: 'iPod Photo Extractor (.ithmb)',
+    },
+    subtitle: {
+      pt: 'Python 3 · Pillow · Binary Parsing (struct)',
+      en: 'Python 3 · Pillow · Binary Parsing (struct)',
+    },
+    desc: {
+      pt: 'Utilitário em Python para varredura recursiva e decodificação binária (struct) de arquivos .ithmb do iPod Nano 6ª geração, exportando PNGs com recorte automático de bordas, upscale 2x, nitidez via Pillow e documentação bilíngue.',
+      en: 'Python utility for recursive scanning and binary decoding (struct) of iPod Nano 6th-gen .ithmb files into PNG images, with automatic border cropping, 2x upscaling, sharpening via Pillow, and bilingual docs.',
+    },
+    tech: ['Python 3', 'Pillow (PIL)', 'Binary Parsing', 'struct', 'Batch'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/MirosmarOliveira/ipod-photo-extractor',
+    isPrivate: false,
+    color: 'from-amber-500/20 to-orange-700/5',
+  },
+  {
+    id: '006',
+    featured: false,
+    status: { pt: 'Open Source', en: 'Open Source' },
+    title: {
+      pt: 'Source Control GitHub & Bitbucket (VS Code)',
+      en: 'Source Control GitHub & Bitbucket (VS Code)',
+    },
+    subtitle: {
+      pt: 'TypeScript · Node.js · VS Code API · Webpack',
+      en: 'TypeScript · Node.js · VS Code API · Webpack',
+    },
+    desc: {
+      pt: 'Extensão customizada para Visual Studio Code que centraliza comandos de commit, push e sincronização simultânea entre múltiplos repositórios GitHub e Bitbucket em uma view integrada na Activity Bar.',
+      en: 'Custom Visual Studio Code extension that centralizes commit, push, and synchronization across multiple GitHub and Bitbucket repositories inside a dedicated Activity Bar view.',
+    },
+    tech: ['TypeScript', 'Node.js', 'VS Code API', 'Webpack', 'ESLint'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/MirosmarOliveira/sourcecontrolgithubandbitbucket',
+    isPrivate: false,
+    color: 'from-indigo-500/20 to-blue-700/5',
+  },
+  {
+    id: '007',
+    featured: false,
+    status: { pt: 'Open Source', en: 'Open Source' },
+    title: {
+      pt: 'Antigravity Bridge — IA para Blender',
+      en: 'Antigravity Bridge — AI for Blender',
+    },
+    subtitle: {
+      pt: 'Python 3 · Sockets TCP · Blender API',
+      en: 'Python 3 · TCP Sockets · Blender API',
+    },
+    desc: {
+      pt: 'Add-on em Python com servidor TCP local (porta 9998) que permite a assistentes de IA controlar e executar comandos de modelagem 3D, materiais e rigging remotamente no Blender com feedback em tempo real no N-Panel.',
+      en: 'Python add-on with a local TCP server (port 9998) enabling AI assistants to remotely execute 3D modeling, material, and rigging commands inside Blender with live N-Panel status feedback.',
+    },
+    tech: ['Python 3', 'Sockets TCP', 'Blender API', 'AI Automation'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/MirosmarOliveira/antigravity_bridge',
+    isPrivate: false,
+    color: 'from-pink-500/20 to-rose-700/5',
+  },
+];

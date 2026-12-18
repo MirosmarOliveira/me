@@ -44,7 +44,7 @@ export default function Footer() {
             {[
               { icon: Github, href: 'https://github.com/MirosmarOliveira', label: 'GitHub', target: '_blank' },
               { icon: Linkedin, href: 'https://www.linkedin.com/in/mirosmar-oliveira-287b9a1b0/', label: 'LinkedIn', target: '_blank' },
-              { icon: Mail, href: 'mailto:contatomirosmaroliveira@hotmail.com', label: 'Email', target: '' },
+              { icon: Mail, href: 'mailto:mirosmaroliveira20@gmail.com', label: 'Email', target: '' },
             ].map(({ icon: Icon, href, label, target }) => (
               <a
                 key={label}

@@ -1,6 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { Send, Github, Linkedin, Mail, Terminal, AlertCircle, Loader2, FileText } from 'lucide-react';
+import { Send, Github, Linkedin, Mail, Phone, Terminal, AlertCircle, Loader2, FileText } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 import { useLanguage } from '../lib/LanguageContext';
 
@@ -167,8 +167,9 @@ export default function Contact() {
                 {[
                   { icon: Github, label: 'GitHub', sub: 'github.com/MirosmarOliveira', href: 'https://github.com/MirosmarOliveira', external: true },
                   { icon: Linkedin, label: 'LinkedIn', sub: 'in/mirosmar-oliveira', href: 'https://www.linkedin.com/in/mirosmar-oliveira-287b9a1b0/', external: true },
-                  { icon: Mail, label: 'E-mail', sub: 'contatomirosmaroliveira@hotmail.com', href: 'mailto:contatomirosmaroliveira@hotmail.com', external: false },
-                  { icon: FileText, label: t('contact_cv_label'), sub: t('contact_cv_sub'), href: 'https://drive.google.com/file/d/1U65TNx4iaEN-FkCQg4ROLur2VCaCPRG6/view?usp=sharing', external: true },
+                  { icon: Mail, label: 'E-mail', sub: 'mirosmaroliveira20@gmail.com', href: 'mailto:mirosmaroliveira20@gmail.com', external: false },
+                  { icon: Phone, label: 'WhatsApp', sub: '(81) 99866-1235', href: 'https://wa.me/5581998661235', external: true },
+                  { icon: FileText, label: t('contact_cv_label'), sub: t('contact_cv_sub'), href: `${import.meta.env.BASE_URL}Curriculo_Mirosmar_Oliveira.pdf`, external: true },
                 ].map(({ icon: Icon, label, sub, href, external }) => (
                   <a
                     key={label}
