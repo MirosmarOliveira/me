@@ -11,6 +11,7 @@ export const skillGroups = [
       { name: 'Spring Security / JWT', iconUrl: `${CDN}/spring/spring-original-wordmark.svg` },
       { name: 'Hibernate / JPA', iconUrl: `${CDN}/hibernate/hibernate-original.svg` },
       { name: 'Maven', iconUrl: `${CDN}/maven/maven-original.svg` },
+      { name: 'Gradle', iconUrl: `${CDN}/gradle/gradle-original.svg` },
       { name: 'Node.js', iconUrl: `${CDN}/nodejs/nodejs-original.svg` },
       { name: 'Python', iconUrl: `${CDN}/python/python-original.svg` },
       { name: 'C#', iconUrl: `${CDN}/csharp/csharp-original.svg` },
@@ -216,5 +217,27 @@ export const projectsList = [
     repoUrl: 'https://github.com/MirosmarOliveira/antigravity_bridge',
     isPrivate: false,
     color: 'from-pink-500/20 to-rose-700/5',
+  },
+  {
+    id: '008',
+    featured: false,
+    status: { pt: 'Open Source', en: 'Open Source' },
+    title: {
+      pt: 'AutoHomeClient — Mod Java 21 (Fabric)',
+      en: 'AutoHomeClient — Java 21 Fabric Mod',
+    },
+    subtitle: {
+      pt: 'Java 21 · Gradle · Fabric API · JUnit 5',
+      en: 'Java 21 · Gradle · Fabric API · JUnit 5',
+    },
+    desc: {
+      pt: 'Mod client-side em Java 21 para Minecraft Fabric 1.21.10 com detecção vetorial de teleporte, comandos customizados via Brigadier, HUD interativo, atalhos de teclado, reconexão automática configurável e testes unitários em JUnit 5.',
+      en: 'Client-side Java 21 mod for Minecraft Fabric 1.21.10 featuring teleport distance detection, Brigadier CLI commands, custom HUD overlay, configurable keybindings, auto-reconnect logic, and JUnit 5 unit tests.',
+    },
+    tech: ['Java 21', 'Gradle', 'Fabric API', 'JUnit 5', 'Brigadier', 'JSON Config'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/MirosmarOliveira/AutoHomeClient',
+    isPrivate: false,
+    color: 'from-sky-500/20 to-indigo-700/5',
   },
 ];
